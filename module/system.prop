@@ -1,0 +1,6 @@
+ro.product.locale=vi-VN
+persist.sys.locale=vi-VN
+persist.sys.language=vi
+persist.sys.country=VN
+persist.sys.wifi.country_code=VN
+persist.sys.timezone=Asia/Ho_Chi_Minh

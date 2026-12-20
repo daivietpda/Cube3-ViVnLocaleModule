@@ -1,0 +1,7 @@
+id=firetv_vi_vn_locale
+name=Fire TV Cube 3 - Vietnamese Locale & Region (vi-VN)
+version=v1.0.0
+versionCode=100
+author=Cube3
+description=Sets default language to Vietnamese (vi) and region to Vietnam (VN) at boot, similar to MoreLocale 2.
+updateJson=https://raw.githubusercontent.com/daivietpda/Cube3-ViVnLocaleModule/main/update.json
