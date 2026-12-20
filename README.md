@@ -32,8 +32,8 @@ From the [Cube3 Module Store](https://github.com/daivietpda/Cube3-ModuleStore) (
 
 ```sh
 adb connect <cube-ip>:5555
-adb push firetv-vi-vn-locale-v1.0.0.zip /data/local/tmp/
-adb shell su -c "magisk --install-module /data/local/tmp/firetv-vi-vn-locale-v1.0.0.zip"
+adb push firetv-vi-vn-locale-v1.0.1.zip /data/local/tmp/
+adb shell su -c "magisk --install-module /data/local/tmp/firetv-vi-vn-locale-v1.0.1.zip"
 adb reboot
 ```
 
@@ -58,7 +58,7 @@ Needs bash and python3. The build is reproducible: the same `module/` gives the 
 
 ## License
 
-[MIT](LICENSE). Made by Cube3 (daivietpda).
+[MIT](LICENSE). Made by daivietpda.
 
 ---
 

@@ -1,5 +1,9 @@
 # Changelog
 
+## v1.0.1 (versionCode 101)
+
+- Author in module.prop is now `daivietpda` (was `Cube3`). No change to what the module does.
+
 ## v1.0.0 (versionCode 100)
 
 - First public release.
